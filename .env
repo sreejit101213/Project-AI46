@@ -1,0 +1,2 @@
+HF_TOKEN= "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"
+GROQ_API_KEY= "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"
